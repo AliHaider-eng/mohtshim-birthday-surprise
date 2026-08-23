@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Happy Birthday Mohtshim 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="space"></canvas>
+
+    <main>
+
+        <!-- INTRO -->
+        <section class="scene active" id="intro">
+
+            <div class="orb"></div>
+
+            <p>A LITTLE SURPRISE</p>
+
+            <h1>
+                I made something<br>
+                <span>special for you.</span>
+            </h1>
+
+            <p>
+                Take a moment. Don't skip anything. ✨
+            </p>
+
+            <button data-next="mystery">
+                Enter the Surprise →
+            </button>
+
+        </section>
+
+
+        <!-- MYSTERY -->
+        <section class="scene" id="mystery">
+
+            <p>BEFORE WE START</p>
+
+            <h2>
+                This isn't just<br>
+                <span>another birthday wish.</span>
+            </h2>
+
+            <p>
+                So please… don't skip anything 👀
+            </p>
+
+            <button data-next="photo">
+                Okay, I'm ready →
+            </button>
+
+        </section>
+
+
+        <!-- PHOTO -->
+        <section class="scene" id="photo">
+
+            <div class="photo-card">
+
+                <div class="photo-placeholder">
+
+                    <img
+                        src="images/birthday-person.jpeg"
+                        alt="Mohtshim Rajpoot">
+
+                </div>
+
+            </div>
+
+            <p>A LITTLE REMINDER</p>
+
+            <h2>
+                Some people are<br>
+                <span>simply unforgettable.</span> ❤️
+            </h2>
+
+            <button data-next="birthday">
+                Continue →
+            </button>
+
+        </section>
+
+
+        <!-- BIRTHDAY -->
+        <section class="scene" id="birthday">
+
+            <div class="birthday-3d">
+
+                <div class="cake-3d">
+
+                    <div class="cake-layer bottom-layer"></div>
+
+                    <div class="cake-layer middle-layer"></div>
+
+                    <div class="cake-layer top-layer"></div>
+
+                    <div class="cream"></div>
+
+                    <div class="candle candle-1">
+                        <span class="flame"></span>
+                    </div>
+
+                    <div class="candle candle-2">
+                        <span class="flame"></span>
+                    </div>
+
+                    <div class="candle candle-3">
+                        <span class="flame"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div id="count">
+                3
+            </div>
+
+
+            <p>
+                TODAY IS YOUR DAY
+            </p>
+
+
+            <h1 class="birthday-title">
+                HAPPY BIRTHDAY 🎉
+            </h1>
+
+
+            <p class="name">
+                Mohtshim Rajpoot
+            </p>
+
+
+            <p class="birthday-sub">
+                Here's to another beautiful chapter. ✨
+            </p>
+
+
+            <button data-next="message">
+                There's more →
+            </button>
+
+        </section>
+
+
+        <!-- MESSAGE -->
+        <section class="scene" id="message">
+
+            <p>
+                A WISH FOR YOU
+            </p>
+
+
+            <h2>
+
+                I hope this new chapter brings you
+
+                <br>
+
+                <span>
+                    happiness, success, peace,
+                </span>
+
+                <br>
+
+                and countless reasons to smile.
+
+            </h2>
+
+
+            <div class="final">
+                You deserve good things. ❤️
+            </div>
+
+
+            <button data-next="final">
+                One More Thing 👀 →
+            </button>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section class="scene" id="final">
+
+            <div class="orb">
+                ✨
+            </div>
+
+
+            <p>
+                YOU MADE IT
+            </p>
+
+
+            <h2>
+
+                If you reached this far…
+
+                <br>
+
+                <span>
+                    you survived my dramatic birthday website. 😂
+                </span>
+
+            </h2>
+
+
+            <p>
+                Now go enjoy your birthday! 🎂❤️
+            </p>
+
+
+            <small>
+                — From Ali Haider
+            </small>
+
+
+            <button
+                id="restart"
+                class="restart">
+                Replay ↻
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- CONFETTI -->
+
+    <div id="confetti"></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

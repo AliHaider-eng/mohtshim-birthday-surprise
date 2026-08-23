@@ -1,0 +1,1 @@
+Put the birthday person photo here as images/birthday-person.jpg. Replace [NAME] and [YOUR NAME] in index.html. To show the image, replace the photo placeholder div with: <img src="images/birthday-person.jpg" alt="Birthday photo"> and add CSS: .photo-card img{width:100%;height:100%;object-fit:cover;border-radius:20px}
